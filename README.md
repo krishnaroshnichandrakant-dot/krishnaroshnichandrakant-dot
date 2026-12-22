@@ -10,11 +10,10 @@
     <img src="https://img.shields.io/badge/Email-Comms-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/krishnaroshnichandrakant-dot?tab=repositories">
-    <img src="https://img.shields.io/badge/Repos-Loadout-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-    <img src="./assets/jets-divider.png" alt="Fighter jet formation divider" width="100%" />
+     <img src="./assets/jets-divider.png" alt="Fighter jet formation divider" width="100%" />
   </a>
 </p>
-
+<img src="https://img.shields.io/badge/Repos-Loadout-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 <img src="./assets/Gemini_Generated_Image_d5c5c14307598678%20%282%29.png" alt="Mission Briefing — Projects and Telemetry" width="100%" />
 
 </div>
