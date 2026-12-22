@@ -11,6 +11,7 @@
   </a>
   <a href="https://github.com/krishnaroshnichandrakant-dot?tab=repositories">
     <img src="https://img.shields.io/badge/Repos-Loadout-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="./assets/jets-divider.png" alt="Fighter jet formation divider" width="100%" />
   </a>
 </p>
 
