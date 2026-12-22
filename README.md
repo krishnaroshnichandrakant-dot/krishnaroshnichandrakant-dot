@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-hud.png" alt="Krishna Vishwakarma — CSE 3rd Year Python Dev" width="100%" />
+<img src="./assets/Gemini_Generated_Image_d5c5c14307598678%20%281%29.png" alt="Krishna Vishwakarma — CSE 3rd Year Python Dev" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/krishna-vishwakarma-b0205a365?utm_source=share_via&utm_content=profile&utm_medium=member_android">
@@ -14,7 +14,7 @@
   </a>
 </p>
 
-<img src="./assets/mission-briefing.png" alt="Mission Briefing — Projects and Telemetry" width="100%" />
+<img src="./assets/Gemini_Generated_Image_d5c5c14307598678%20%282%29.png" alt="Mission Briefing — Projects and Telemetry" width="100%" />
 
 </div>
 
