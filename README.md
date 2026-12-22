@@ -14,14 +14,7 @@
   </a>
 </p>
 
-<!-- Animated Typing HUD Line -->
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=FF453A¢er=true&vCenter=true&width=600&lines=TARGET+LOCKED+%C2%B7+CODE+DEPLOYED;PYTHON+%26+AI+DEVELOPER;CSE+3RD+YEAR+%C2%B7+MIET+MEERUT;SCAN+%C2%B7+BUILD+%C2%B7+SHIP" alt="Typing SVG" />
-
-<!-- Jet Formation Divider -->
-<img src="./assets/jets-divider.png" alt="Fighter jet formation divider" width="100%" />
-
-<!-- Crimson HUD Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ff3b30,100:0d1117&height=3§ion=header" width="100%" />
+<img src="./assets/Gemini_Generated_Image_d5c5c14307598678%20%282%29.png" alt="Mission Briefing — Projects and Telemetry" width="100%" />
 
 </div>
 
